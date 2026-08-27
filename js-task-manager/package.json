@@ -1,0 +1,12 @@
+{
+  "name": "js-task-manager",
+  "version": "1.0.0",
+  "description": "A beginner-friendly command-line task manager",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": ["cli", "tasks", "javascript"],
+  "license": "MIT"
+}
